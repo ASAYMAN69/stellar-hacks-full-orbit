@@ -1,0 +1,15 @@
+# Rust's output directory
+target/
+*.wasm
+
+# Local settings
+.soroban
+.stellar
+
+# Secrets / local env — never commit
+.env
+.env.*
+!.env.example
+*.toml.key
+*seed*
+*secret*
